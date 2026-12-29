@@ -23,8 +23,10 @@
 </p>
 
 </div>
+
+---
+
 ## Home
-</div>
 
 <table>
   <tr>
