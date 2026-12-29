@@ -35,10 +35,10 @@
         <img src="https://github.com/RomeoSama.png" width="130" alt="RomeoSama avatar" />
       </a>
       <br /><br />
-      <img src="https://img.shields.io/badge/ONLINE-2ea44f?style=flat-square" alt="ONLINE" />
+      <img src="https://img.shields.io/badge/ONLINE-2ea44f?style=flat-square" alt="Online" />
     </td>
     <td>
-      <h3>Hey, I'm RomeoSama 👋</h3>
+      <h3>Hey, I'm RomeoSama</h3>
       <p><b>Developer</b> · Telegram Bots · Web Scraping · PDF Automation</p>
       <p><a href="https://github.com/RomeoSama?tab=repositories"><img src="https://img.shields.io/badge/Repos-181717?style=flat-square&logo=github&logoColor=white" alt="Repos" /></a></p>
       <p><a href="#connect"><img src="https://img.shields.io/badge/Connect-0969da?style=flat-square" alt="Connect" /></a></p>
