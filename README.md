@@ -31,6 +31,7 @@
 <table>
   <tr>
     <td align="center" width="180">
+      <br /><br />
       <a href="https://github.com/RomeoSama">
         <img src="https://github.com/RomeoSama.png" width="130" alt="RomeoSama avatar" />
       </a>
