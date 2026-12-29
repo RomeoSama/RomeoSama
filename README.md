@@ -31,7 +31,6 @@
 <table>
   <tr>
     <td align="center" width="180">
-      <br /><br />
       <a href="https://github.com/RomeoSama">
         <img src="https://github.com/RomeoSama.png" width="130" alt="RomeoSama avatar" />
       </a>
@@ -40,9 +39,10 @@
     </td>
     <td>
       <h3>Hey, I'm RomeoSama</h3>
-      <p><b>Developer</b> · Telegram Bots · Web Scraping · PDF Automation</p>
+      <p><b>Developer</b> · GitHub Bots · Web Scraping · PDF Automation</p>
       <p><a href="https://github.com/RomeoSama?tab=repositories"><img src="https://img.shields.io/badge/Repos-181717?style=flat-square&logo=github&logoColor=white" alt="Repos" /></a></p>
-      <p><a href="https://github.com/RomeoSama/mss"><img src="https://img.shields.io/badge/MSS-181717?style=flat-square&logo=github&logoColor=white" alt="MSS" /></a></p>
+      <p><a href="https://github.com/RomeoSama"><img src="https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=x&logoColor=white" alt="Twitter" /></a></p>
+      <p><a href="https://github.com/RomeoSama"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a></p>
       <p><a href="#connect"><img src="https://img.shields.io/badge/Connect-0969da?style=flat-square" alt="Connect" /></a></p>
     </td>
   </tr>
