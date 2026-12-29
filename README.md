@@ -36,18 +36,29 @@
       </a>
       <br /><br />
       <img src="https://img.shields.io/badge/ONLINE-2ea44f?style=flat-square" alt="Online" />
+      <br /><br />
+      <sub><b>RomeoSama</b></sub>
     </td>
     <td valign="top">
-      <h3>Hey, I'm RomeoSama</h3>
-      <p><b>Developer</b> · Telegram Bots · Web Scraping · PDF Automation</p>
-      <p>Building automation tools and Telegram bots with Python and JavaScript.</p>
+      <h2>Hey, I'm RomeoSama 👋</h2>
+      <p><b>Developer</b> · Python · JavaScript · Node.js</p>
+      <p>I build Telegram bots and automation tools, with a focus on web scraping and turning content into useful formats.</p>
+      <p><b>Currently focused on</b></p>
+      <ul>
+        <li>Telegram bot development and serverless deployments</li>
+        <li>Web scraping and automated PDF generation</li>
+        <li>Making small tools that simplify repetitive tasks</li>
+      </ul>
+      <p><b>Featured work</b></p>
+      <ul>
+        <li><a href="https://github.com/RomeoSama/mss"><b>mss</b></a> — Telegram bot project</li>
+        <li><b>Comic Scraper Bot</b> — scrapes comics, converts them to PDFs, and delivers them through Telegram</li>
+      </ul>
       <p>
-        <a href="https://github.com/RomeoSama?tab=repositories"><img src="https://img.shields.io/badge/Repos-181717?style=flat-square&logo=github&logoColor=white" alt="Repos" /></a>
-        <a href="https://github.com/RomeoSama/mss"><img src="https://img.shields.io/badge/MSS-181717?style=flat-square&logo=github&logoColor=white" alt="MSS project" /></a>
-      </p>
-      <p>
-        <a href="#stack"><img src="https://img.shields.io/badge/Stack-3776AB?style=flat-square" alt="Stack" /></a>
-        <a href="#connect"><img src="https://img.shields.io/badge/Connect-0969da?style=flat-square" alt="Connect" /></a>
+        <a href="https://github.com/RomeoSama?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
+        <a href="#projects"><img src="https://img.shields.io/badge/Projects-0969da?style=flat-square&logo=github&logoColor=white" alt="Projects" /></a>
+        <a href="#stack"><img src="https://img.shields.io/badge/Tech_Stack-3776AB?style=flat-square" alt="Tech stack" /></a>
+        <a href="#connect"><img src="https://img.shields.io/badge/Connect-2ea44f?style=flat-square" alt="Connect" /></a>
       </p>
     </td>
   </tr>
@@ -61,7 +72,11 @@
   "name": "RomeoSama",
   "handle": "RomeoSama",
   "role": "Developer",
-  "focus": ["Telegram Bots", "Web Scraping", "PDF Automation"],
+  "focus": [
+    "Telegram Bots",
+    "Web Scraping",
+    "PDF Automation"
+  ],
   "stack": {
     "core": ["Python", "JavaScript", "Node.js"],
     "tools": ["Git", "GitHub", "Heroku"]
@@ -70,11 +85,13 @@
     {
       "name": "mss",
       "url": "https://github.com/RomeoSama/mss",
-      "stack": "JavaScript"
+      "stack": "JavaScript",
+      "status": "In development"
     },
     {
       "name": "Comic Scraper Bot",
-      "stack": "Python"
+      "stack": "Python",
+      "status": "In development"
     }
   ]
 }
