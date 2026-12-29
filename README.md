@@ -40,8 +40,15 @@
     <td valign="top">
       <h3>Hey, I'm RomeoSama</h3>
       <p><b>Developer</b> · Telegram Bots · Web Scraping · PDF Automation</p>
-      <p><a href="https://github.com/RomeoSama?tab=repositories"><img src="https://img.shields.io/badge/Repos-181717?style=flat-square&logo=github&logoColor=white" alt="Repos" /></a></p>
-      <p><a href="#connect"><img src="https://img.shields.io/badge/Connect-0969da?style=flat-square" alt="Connect" /></a></p>
+      <p>Building automation tools and Telegram bots with Python and JavaScript.</p>
+      <p>
+        <a href="https://github.com/RomeoSama?tab=repositories"><img src="https://img.shields.io/badge/Repos-181717?style=flat-square&logo=github&logoColor=white" alt="Repos" /></a>
+        <a href="https://github.com/RomeoSama/mss"><img src="https://img.shields.io/badge/MSS-181717?style=flat-square&logo=github&logoColor=white" alt="MSS project" /></a>
+      </p>
+      <p>
+        <a href="#stack"><img src="https://img.shields.io/badge/Stack-3776AB?style=flat-square" alt="Stack" /></a>
+        <a href="#connect"><img src="https://img.shields.io/badge/Connect-0969da?style=flat-square" alt="Connect" /></a>
+      </p>
     </td>
   </tr>
 </table>
