@@ -41,7 +41,6 @@
       <p><b>Developer</b> · Telegram Bots · Web Scraping · PDF Automation</p>
       <p><a href="https://github.com/RomeoSama?tab=repositories"><img src="https://img.shields.io/badge/Repos-181717?style=flat-square&logo=github&logoColor=white" alt="Repos" /></a></p>
       <p><a href="https://github.com/RomeoSama/mss"><img src="https://img.shields.io/badge/MSS-181717?style=flat-square&logo=github&logoColor=white" alt="MSS" /></a></p>
-      <p><a href="#projects"><img src="https://img.shields.io/badge/Comic_Scraper-3776AB?style=flat-square&logo=python&logoColor=white" alt="Comic Scraper" /></a></p>
       <p><a href="#stack"><img src="https://img.shields.io/badge/Stack-3776AB?style=flat-square" alt="Stack" /></a></p>
       <p><a href="#connect"><img src="https://img.shields.io/badge/Connect-0969da?style=flat-square" alt="Connect" /></a></p>
     </td>
