@@ -24,6 +24,7 @@
 
 </div>
 ## Home
+</div>
 
 <table>
   <tr>
