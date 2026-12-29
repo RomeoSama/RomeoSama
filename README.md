@@ -35,7 +35,7 @@
         <img src="https://github.com/RomeoSama.png" width="130" alt="RomeoSama avatar" />
       </a>
       <br /><br />
-      <img src="./assets/online.svg" alt="Online" width="92" height="22" />
+      <img src="https://img.shields.io/badge/ONLINE-2ea44f?style=flat-square" alt="ONLINE" />
     </td>
     <td>
       <h3>Hey, I'm RomeoSama 👋</h3>
