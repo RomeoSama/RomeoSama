@@ -1,11 +1,11 @@
- <a id="top"></a>
+<a id="top"></a>
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img src="./assets/banner-light.svg" width="100%" alt="Browser window for github.com/RomeoSama. Romeo — Telegram bots, web scraping, and PDF automation." />
+  <img src="./assets/banner-light.svg" width="100%" alt="Browser window for github.com/RomeoSama. Hey, I'm RomeoSama — Developer, Telegram Bots, Web Scraping, and PDF Automation." />
 </picture>
 
 <p>
@@ -23,7 +23,6 @@
 </p>
 
 </div>
-
 ---
 
 ## Home
